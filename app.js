@@ -239,7 +239,7 @@
   /* ---------------- envelope ---------------- */
   $('#envelope').addEventListener('click', e => {
     const env = e.currentTarget; if (env.classList.contains('open')) return;
-    env.classList.add('open'); $('#envHint').textContent = 'happy birthday, beautiful 💗';
+    env.classList.add('open'); $('#envHint').textContent = 'happy birthday, Bubu 💗';
     const r = env.getBoundingClientRect(); burst(r.left + r.width / 2, r.top, 30, ['heart']);
     chime(784); setTimeout(() => chime(1047), 200);
   });

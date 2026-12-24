@@ -208,3 +208,6 @@ footer{padding:40px 20px 90px;text-align:center;font-weight:600;color:var(--rose
 }
 .cake-real[hidden]{display:none}
 .envelope{margin-top:250px}
+.letter br{display:block;content:"";margin-bottom:6px}
+.letter .tagline{display:block;margin-top:10px;font-family:var(--script);font-size:20px;color:var(--hot);text-align:center}
+.envelope{margin-top:330px}
