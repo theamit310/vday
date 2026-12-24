@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Vidisha 🎀</title>
+<meta name="theme-color" content="#ffd6e7">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- floating hearts background -->
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- gift intro -->
+<div id="intro" role="dialog" aria-label="A gift for you">
+  <p class="intro-hint">psst… this one's for you</p>
+  <button class="gift" id="gift" aria-label="Open your gift">
+    <span class="lid"><span class="bow"><i></i><i></i></span></span>
+    <span class="box"></span>
+  </button>
+  <p class="intro-tap">tap the gift 🎀</p>
+</div>
+
+<button id="music" class="music" aria-label="Play music" title="Play music">♪</button>
+
+<main>
+  <!-- hero -->
+  <section class="hero">
+    <p class="kicker">it's a very special day</p>
+    <h1><span class="hb">Happy Birthday</span><span class="name" id="name">Vidisha</span></h1>
+    <p class="sub">to the girl who makes every room a little pinker ✨</p>
+    <div class="stack" id="stack" title="tap to shuffle">
+      <figure class="pol" style="--r:-8deg"><img src="photos/pinksaree.jpg" alt="Vidisha in a pink saree"><figcaption>pretty in pink</figcaption></figure>
+      <figure class="pol" style="--r:6deg"><img src="photos/bridal.jpg" alt="Vidisha in gold jewellery and a nath"><figcaption>all that glitters</figcaption></figure>
+      <figure class="pol" style="--r:-2deg"><img src="photos/red.jpg" alt="Vidisha in a red floral dress"><figcaption>birthday girl 💗</figcaption></figure>
+    </div>
+    <p class="hint">tap the photos to shuffle them</p>
+    <a class="scroll" href="#then">scroll down, there's more ↓</a>
+  </section>
+
+  <!-- then & now -->
+  <section id="then" class="then reveal">
+    <h2>Once upon a time…</h2>
+    <div class="tn">
+      <figure class="pol tilt-l"><img src="photos/baby.jpg" alt="Baby Vidisha in a little sun hat with her dad"><figcaption>a tiny sun hat 👒</figcaption></figure>
+      <div class="arrow" aria-hidden="true">➜</div>
+      <figure class="pol tilt-r"><img src="photos/hat.jpg" alt="Vidisha in a straw hat"><figcaption>…a slightly bigger sun hat</figcaption></figure>
+    </div>
+    <p class="note">some things never change. that same cute face, still stealing the show.</p>
+  </section>
+
+  <!-- flip gallery -->
+  <section class="moods reveal">
+    <h2>The many moods of Vidisha</h2>
+    <p class="hint">tap a card to flip it 💌</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- glam queen -->
+  <section class="glam reveal">
+    <figure class="pol tilt-l big"><img src="photos/artist.jpg" alt="Vidisha doing makeup in a pink shirt"><figcaption>the glam queen at work 💄</figcaption></figure>
+    <div class="glam-text">
+      <h2>Glam queen</h2>
+      <p>Smoky eyes, perfect contour, a brush in one hand and the whole room's attention in the other.
+         She makes everyone feel like the main character. Today it's her turn.</p>
+      <button class="btn" id="sparkleBtn">add some sparkle ✨</button>
+    </div>
+  </section>
+
+  <!-- balloons -->
+  <section class="balloons reveal">
+    <h2>Pop the balloons</h2>
+    <p class="hint">each one is hiding a birthday wish · <b id="popped">0</b>/8 popped</p>
+    <div class="sky" id="sky"></div>
+    <p class="wish" id="wish" aria-live="polite">&nbsp;</p>
+  </section>
+
+  <!-- cake -->
+  <section class="cake-sec reveal">
+    <h2>Make a wish 🕯️</h2>
+    <p class="hint" id="cakeHint">tap each flame to blow out the candles</p>
+    <div class="cake" id="cake">
+      <div class="candles" id="candles"></div>
+      <div class="tier t3"><span class="drip"></span></div>
+      <div class="tier t2"><span class="drip"></span></div>
+      <div class="tier t1"><span class="drip"></span><span class="cname">Vidisha</span></div>
+      <div class="plate"></div>
+    </div>
+    <div class="cake-real" id="cakeReal" hidden>
+      <figure class="pol tilt-r"><img src="photos/cake.jpg" alt="Pink butterfly birthday cake with Vidisha's name"><figcaption>make it pop like pink champagne 🥂</figcaption></figure>
+      <p class="note">wish made. now go eat the real one 🍰</p>
+    </div>
+  </section>
+
+  <!-- memories -->
+  <section class="memories reveal">
+    <h2>Favourite moments</h2>
+    <div class="mem">
+      <figure class="pol tape tilt-l"><img src="photos/pandal.jpg" alt="Selfie at a Durga Puja pandal"><figcaption>pandal hopping, all smiles</figcaption></figure>
+      <figure class="pol tape tilt-r"><img src="photos/mall.jpg" alt="Mirror selfie at the mall"><figcaption>pink shirt kind of day 💕</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- letter -->
+  <section class="letter-sec reveal">
+    <h2>One more thing…</h2>
+    <button class="envelope" id="envelope" aria-label="Open the letter">
+      <span class="flap"></span>
+      <span class="paper">
+        <span class="letter">
+          <b>Dear Vidisha,</b>
+          Happy birthday to the prettiest smile, the loudest laugh and the kindest heart.
+          Thank you for making ordinary days feel like celebrations.
+          I hope this year brings you everything you wish for: more glam, more giggles,
+          more cake, and a lot of love. Never stop being exactly you.
+          <i>With all my love, Amit 💗</i>
+        </span>
+      </span>
+      <span class="front"></span>
+      <span class="seal">💌</span>
+    </button>
+    <p class="hint" id="envHint">tap the envelope</p>
+  </section>
+
+  <footer>
+    <p class="name small">Happy Birthday, Vidisha</p>
+    <p>made with 💗 just for you</p>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
