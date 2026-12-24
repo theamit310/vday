@@ -242,6 +242,13 @@
     env.classList.add('open'); $('#envHint').textContent = 'happy birthday, Bubu 💗';
     const r = env.getBoundingClientRect(); burst(r.left + r.width / 2, r.top, 30, ['heart']);
     chime(784); setTimeout(() => chime(1047), 200);
+    // make sure the opened letter never covers the heading above it
+    setTimeout(() => {
+      const h = env.parentElement.querySelector('h2').getBoundingClientRect();
+      const p = env.querySelector('.paper').getBoundingClientRect();
+      const gap = h.bottom + 16 - p.top;
+      if (gap > 0) env.style.marginTop = (parseFloat(getComputedStyle(env).marginTop) + gap) + 'px';
+    }, 1400);
   });
 
   /* ---------------- reveal on scroll ---------------- */
