@@ -236,6 +236,16 @@
     candles.appendChild(c);
   }
 
+  /* ---------------- favourite food ---------------- */
+  const yums = ['Yummmm! 😋', 'Ek aur? 🤭', 'Bubu ka favourite 💛', 'Extra chutney please 🥥', 'Diet kal se 😜'];
+  let yi = 0;
+  document.querySelectorAll('.yum').forEach(b => b.addEventListener('click', e => {
+    b.classList.remove('bite'); void b.offsetWidth; b.classList.add('bite');
+    burst(e.clientX, e.clientY, 14); chime(880 + yi * 40);
+    const t = $('#yumtext'); t.textContent = yums[yi++ % yums.length];
+    t.classList.remove('show'); void t.offsetWidth; t.classList.add('show');
+  }));
+
   /* ---------------- envelope ---------------- */
   $('#envelope').addEventListener('click', e => {
     const env = e.currentTarget; if (env.classList.contains('open')) return;

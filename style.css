@@ -213,3 +213,14 @@ footer{padding:40px 20px 90px;text-align:center;font-weight:600;color:var(--rose
 .envelope{margin-top:330px}
 .envelope{margin-top:440px}
 .envelope{transition:margin-top .6s ease}
+/* favourite food */
+.yum{cursor:pointer}
+.food .pol{width:min(300px,80vw)}
+.food .pol img{aspect-ratio:auto;height:auto}
+.food .mem{align-items:center}
+.yum .cap{display:block;font-family:var(--hand);font-size:22px;color:var(--berry);padding:6px 4px 10px}
+.yum.bite{animation:bite .4s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bite{40%{transform:scale(.92) rotate(-6deg)}}
+.cheers{font-family:var(--script);font-size:clamp(24px,5.5vw,34px);color:var(--hot);max-width:560px;line-height:1.4;text-shadow:2px 2px 0 #fff}
+.yumtext{min-height:40px;font-family:var(--hand);font-size:28px;color:var(--berry)}
+.yumtext.show{animation:popin .45s cubic-bezier(.3,1.6,.5,1)}
